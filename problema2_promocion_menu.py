@@ -4,10 +4,10 @@ Curso: Fundamentos de Programación (213022)
 Fase 5 - Evaluación Final POA
 Problema 2: Promoción en el menú de un restaurante
 
-Estudiante: [ESCRIBA AQUÍ SU NOMBRE COMPLETO]
-Grupo: [ESCRIBA AQUÍ SU GRUPO]
+Estudiante: jesus arley chamorro zambrano
+Grupo: 213022_270
 Programa: Ingeniería de Sistemas
-Centro: [ESCRIBA AQUÍ SU CENTRO]
+Centro: Escuela de Ciencias Básicas, Tecnología e Ingeniería ECBTI zona occidente dosquebradas
 """
 
 # ---------------------------------------------------------------
